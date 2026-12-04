@@ -1,5 +1,5 @@
-pytorch-lightning==2.1.0
-torch==2.1.2
+pytorch-lightning==2.6.1
+torch==2.13.0
 torchvision==0.16.2
 Pillow
 open3d
@@ -12,7 +12,7 @@ pytorch-wavelets
 PyWavelets
 spconv-cu120
 numpy<2
-setuptools==69.5.1
+setuptools==84.1.0
 einops
 timm
 trimesh
