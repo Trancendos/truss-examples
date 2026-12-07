@@ -1,5 +1,5 @@
 absl-py==2.3.0
-accelerate==1.9.0
+accelerate==1.15.0
 annotated-types==0.7.0
 anyio==4.9.0
 anykeystore==0.2
@@ -46,7 +46,7 @@ execnet==2.1.1
 executing==2.2.0
 expecttest==0.3.0
 fastjsonschema==2.21.1
-filelock==3.18.0
+filelock==4.3.0
 flatbuffers==25.2.10
 fonttools==4.58.1
 fqdn==1.5.1
@@ -246,7 +246,7 @@ tornado==6.5.1
 tqdm==4.67.1
 traitlets==5.14.3
 transaction==5.0
-transformers==4.42.2
+transformers==5.10.1
 translationstring==1.4
 typer==0.16.0
 types-dataclasses==0.6.6
